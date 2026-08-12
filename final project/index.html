@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizDesk - Home | Challenge Your Mind</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">QuizDesk</div>
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="quiz.html">My Quiz</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li>
+                        <button class="theme-toggle" id="themeToggle">
+                            <i class="fas fa-moon"></i>
+                            <i class="fas fa-sun" style="display: none;"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Challenge Your Mind</h1>
+            <p>Test your knowledge across multiple categories. Compete with friends and climb the leaderboard!</p>
+            <a href="#categories" class="hero-btn" id="startNowBtn">Start Now</a>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Quizzes</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">10K+</span>
+                    <span class="stat-label">Players</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4.8</span>
+                    <span class="stat-label">Rating</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <h2 class="section-title">Choose Your Challenge</h2>
+        <div class="categories-grid">
+            <div class="category-card" data-category="education">
+                <div class="category-icon" style="background: linear-gradient(135deg, #6C63FF20, #6C63FF40);">
+                    <i class="fas fa-graduation-cap" style="color: #6C63FF;"></i>
+                </div>
+                <h3>Education</h3>
+                <p>General knowledge, science, history</p>
+                <span class="question-count">10 Questions</span>
+                <button class="start-quiz-btn" onclick="location.href='quiz.html?category=education'">Start Quiz</button>
+            </div>
+
+            <div class="category-card" data-category="fun">
+                <div class="category-icon" style="background: linear-gradient(135deg, #FF6B6B20, #FF6B6B40);">
+                    <i class="fas fa-gamepad" style="color: #FF6B6B;"></i>
+                </div>
+                <h3>Fun</h3>
+                <p>Movies, music, pop culture</p>
+                <span class="question-count">10 Questions</span>
+                <button class="start-quiz-btn" onclick="location.href='quiz.html?category=fun'">Start Quiz</button>
+            </div>
+
+            <div class="category-card" data-category="iqtest">
+                <div class="category-icon" style="background: linear-gradient(135deg, #4ECDC420, #4ECDC440);">
+                    <i class="fas fa-brain" style="color: #4ECDC4;"></i>
+                </div>
+                <h3>IQ Test</h3>
+                <p>Logic, patterns, reasoning</p>
+                <span class="question-count">10 Questions</span>
+                <button class="start-quiz-btn" onclick="location.href='quiz.html?category=iqtest'">Start Quiz</button>
+            </div>
+
+            <div class="category-card" data-category="tech">
+                <div class="category-icon" style="background: linear-gradient(135deg, #FFD93D20, #FFD93D40);">
+                    <i class="fas fa-laptop-code" style="color: #FFD93D;"></i>
+                </div>
+                <h3>Tech Quiz</h3>
+                <p>Programming, gadgets, AI</p>
+                <span class="question-count">10 Questions</span>
+                <button class="start-quiz-btn" onclick="location.href='quiz.html?category=tech'">Start Quiz</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-logo">QuizDesk</h3>
+                <p class="footer-description">Challenge your mind with interactive quizzes. Learn, compete, and grow with QuizDesk.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="quiz.html">My Quiz</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="quiz.html?category=education">Education</a></li>
+                    <li><a href="quiz.html?category=fun">Fun</a></li>
+                    <li><a href="quiz.html?category=iqtest">IQ Test</a></li>
+                    <li><a href="quiz.html?category=tech">Tech Quiz</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-envelope"></i> support@quizdesk.com</li>
+                    <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Quiz Street</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 QuizDesk. All rights reserved. Made with <i class="fas fa-heart" style="color: #FF6B6B;"></i> for quiz lovers. By Masooma </p>
+        </div>
+    </footer>
+
+    <script src="./scrpit.js"></script>
+</body>
+</html>

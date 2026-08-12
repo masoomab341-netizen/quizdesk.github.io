@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizDesk - Leaderboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dark-mode">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">QuizDesk</div>
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="quiz.html">My Quiz</a></li>
+                    <li><a href="leaderboard.html" class="active">Leaderboard</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li>
+                        <button class="theme-toggle" id="themeToggle">
+                            <i class="fas fa-moon"></i>
+                            <i class="fas fa-sun" style="display: none;"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Leaderboard Container -->
+    <div class="leaderboard-page">
+        <div class="leaderboard-container">
+            <h1 class="leaderboard-title">
+                <i class="fas fa-trophy" style="color: #FFD700;"></i> 
+                Leaderboard
+            </h1>
+
+            <div class="score-save-section" id="scoreSaveSection" style="display: none;">
+                <h2>Your Score: <span id="currentScore">0</span>%</h2>
+                <div class="save-input-group">
+                    <input type="text" id="playerName" placeholder="Enter your name" class="name-input">
+                    <button id="saveScoreBtn" class="save-btn">Save Score</button>
+                </div>
+            </div>
+
+            <div class="leaderboard-list" id="leaderboardList">
+                <!-- Leaderboard items will be inserted here -->
+                <p class="no-scores">No scores yet. Be the first!</p>
+            </div>
+            
+
+            <button class="play-again-btn" onclick="location.href='index.html'">
+                <i class="fas fa-redo"></i> Play Again
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-logo">QuizDesk</h3>
+                <p class="footer-description">Challenge your mind with interactive quizzes. Learn, compete, and grow with QuizDesk.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="quiz.html">My Quiz</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="quiz.html?category=education">Education</a></li>
+                    <li><a href="quiz.html?category=fun">Fun</a></li>
+                    <li><a href="quiz.html?category=iqtest">IQ Test</a></li>
+                    <li><a href="quiz.html?category=tech">Tech Quiz</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-envelope"></i> support@quizdesk.com</li>
+                    <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Quiz Street</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 QuizDesk. All rights reserved. Made with <i class="fas fa-heart" style="color: #FF6B6B;"></i> for quiz lovers. By Masooma</p>
+        </div>
+    </footer>
+
+    <script src="./scrpit.js"></script>
+</body>
+</html>
